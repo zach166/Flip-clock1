@@ -97,7 +97,6 @@
     const dateLabel = document.getElementById("dateLabel");
     const options = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
     dateLabel.textContent = date.toLocaleDateString(undefined, options);
-    ampmLabel.textContent = use24Hour ? "" : (date.getHours() >= 12 ? "PM" : "AM");
   }
 
   function tick() {
